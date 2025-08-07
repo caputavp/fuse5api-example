@@ -1,6 +1,6 @@
 <?php
 
-require_once "../config/pdi.config.php";
+require_once "../config/greenteam.config.php";
 
 if (!isset($_POST)) {
     if (!isset($_POST["services"])) {
