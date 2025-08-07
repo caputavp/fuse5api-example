@@ -1,0 +1,50 @@
+body {
+	color: white;
+	background-color: #0f0f0f;
+}
+
+hr {
+	background-color: gray;
+}
+
+pre {
+	color: white;
+	background-color: #2f2f2f;
+	padding: 4px;
+	border-radius: 4px
+}
+
+input {
+	border-radius: 4px;
+	border: 2px solid gray;
+	padding: 2px 4px 2px 4px;
+}
+
+input[type=text]:disabled {
+	background-color: #333;
+	color: white;
+}
+
+button {
+	border-radius: 4px;
+}
+
+.container {
+	display: block;
+	padding: 8px;
+}
+
+.panel {
+	background-color: #1f1f1f;
+	border-radius: 4px;
+	margin-top: 8px;
+}
+
+.centered {
+	text-align: center;
+}
+
+#token {
+	width: 240px;
+	text-align: center;
+}
